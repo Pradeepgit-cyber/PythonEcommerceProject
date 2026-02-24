@@ -1,0 +1,12 @@
+2026-02-24 19:48:09,419 - INFO - Launching browser: chrome
+2026-02-24 19:48:11,380 - INFO - Navigated to URL: https://www.saucedemo.com
+2026-02-24 19:48:11,384 - INFO - Entering username
+2026-02-24 19:48:11,502 - INFO - Entering password
+2026-02-24 19:48:11,530 - INFO - Clicking login button
+2026-02-24 19:48:11,596 - INFO - Closing browser
+2026-02-24 19:52:26,390 - INFO - Launching browser: chrome
+2026-02-24 19:52:28,655 - INFO - Navigated to URL: https://www.saucedemo.com
+2026-02-24 19:52:28,658 - INFO - Entering username
+2026-02-24 19:52:28,771 - INFO - Entering password
+2026-02-24 19:52:28,803 - INFO - Clicking login button
+2026-02-24 19:52:28,870 - INFO - Closing browser
